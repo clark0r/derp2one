@@ -1,0 +1,8 @@
+name = "derp2one"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+preview_urls = false
+workers_dev = false
+
+[triggers]
+crons = ["0 2 * * *"]  # Daily at 02:00 UTC
